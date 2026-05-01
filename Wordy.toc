@@ -1,0 +1,11 @@
+## Interface: 120005
+## Title: Wordy
+## Notes: A roleplaying addon with the intent on making it easier to see a whole post's text at a glance.
+## Author: Zevalys Mooncrown
+## Version: 1.0.0
+## RequiredDeps:
+## X-Curse-Project-ID: 999999
+## SavedVariables:
+## SavedVariablesPerCharacter: WordyDB
+
+Wordy.lua
